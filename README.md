@@ -15,7 +15,9 @@
 
 ## ✨ About me
 
-I'm a 5th semester B.Tech CSE (AI) student at **TKM College of Engineering**. I like turning ML ideas into things that actually run: simulations, web apps and desktop tools. I've led the team on most of my college projects.
+I'm Muhammed Hanan, a third-year Computer Science and Engineering (AI) student at TKM College of Engineering, India.
+I'm interested in applied AI, computer vision, reinforcement learning and Android development. I enjoy building practical solutions to real-world problems.
+I'm currently leading a five-member team developing AidVision, an offline first-aid assistance prototype powered by on-device computer vision.
 
 Right now I'm:
 
