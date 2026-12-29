@@ -1,19 +1,21 @@
-<img src="./assets/vision/banner.svg" width="100%" alt="Muhammed Hanan — Applied AI + Android. A runner with pose landmarks." />
+<img src="./assets/vision/banner.svg" width="100%" alt="Muhammed Hanan — AI/ML + Computer Vision. A runner with pose landmarks." />
 
 ## About me
 
-I build Android apps and experiment with computer vision. I’m especially interested in what a phone can do offline, from tracking body movements with its camera to turning messages into deadline reminders.
+I work on machine learning and computer vision. I’m especially interested in building Android apps that can run models offline, directly on the device.
+
+## AI & ML in practice
+
+- **Computer vision** · I used MediaPipe to track 33 body landmarks in real time with a phone’s camera.
+- **Reinforcement learning** · I trained [four drones](https://github.com/Mohd-Hanan/Wildfire-Suppressing-Multi-Drone-Agent) with PPO to fight a simulated wildfire while managing battery life and refills.
+- **Unsupervised learning** · I used K-means to [group customers](https://github.com/Mohd-Hanan/IML-PROJECT) by age, income and spending, then visualized the clusters with PCA.
 
 ## Toolkit
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/vision/tools-dark.svg" />
-  <img src="./assets/vision/tools-light.svg" width="100%" alt="Python, Kotlin, Java, PyTorch, Android and Git" />
+  <img src="./assets/vision/tools-light.svg" width="100%" alt="Python, PyTorch, scikit-learn, NumPy, Kotlin and Android" />
 </picture>
-
-## GitHub activity
-
-[![My GitHub contribution calendar](./assets/vision/activity.svg)](https://github.com/Mohd-Hanan?tab=repositories)
 
 ---
 
